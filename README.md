@@ -1,6 +1,6 @@
 # 배전공가 이상 탐지 (Wire Detection & Change Analysis)
 
-동일 지점의 전주(Pole), 완금(Crossarm), 전선(Wire)을 YOLOv11l-seg로 분할한 뒤, 두 시점의 이미지를 비교해 설비가 새로 추가되거나 철거된 부분을 탐지하는 코드입니다.
+동일 지점의 전주(Pole), 완금(Crossarm), 전선(Wire)을 YOLOv11l-seg로 분할한 뒤, 두 시점의 이미지를 비교해 설비가 새로 추가되거나 철거된 부분을 탐지
 
 > 이훈제, 김진성, 정세훈, 심춘보. (2025). 딥러닝 기반 객체 탐지를 활용한 배전공가 이상 탐지 모델 연구. *스마트미디어저널*, 14(8), 60–72.  
 > [PDF](https://www.kism.or.kr/file/memoir/14_8_7.pdf) | [DOI](https://doi.org/10.30693/SMJ.2025.14.8.60) | [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003234567)
